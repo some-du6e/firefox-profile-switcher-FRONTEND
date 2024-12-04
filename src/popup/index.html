@@ -12,7 +12,7 @@
         <h3>Firefox Profile Switcher</h3>
         <!--hot dookey button-->
         <button 
-          onclick="document.getElementById('settings').hidden = !document.getElementById('settings').hidden; document.getElementById('main').hidden = !document.getElementById('main').hidden;"
+         id="settings-button"
         >
           settings
         </button>
@@ -31,19 +31,9 @@
         </button>
       </div>
       <i class="fa-solid fa-gear"></i>
-      <script src="index.js"></script>
+     
     </div>
-
-    <div hidden id="settings">
-        <button 
-          onclick="document.getElementById('settings').hidden = !document.getElementById('settings').hidden; document.getElementById('main').hidden = !document.getElementById('main').hidden;"
-        >
-        settings
-        </button>
-      <button id="RESET" onclick="confirmReset()">RESET</button>
-      <script>
-        
-      </script>
-    </div>
+  </body>
+    <script src="index.js"></script>
   </body>
 </html>
